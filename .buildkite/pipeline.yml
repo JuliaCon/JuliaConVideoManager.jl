@@ -5,5 +5,4 @@ steps:
           version: 1.7
     command: "process.sh"
     agents:
-      queue: "juliagpu"
-      cuda: "*"
+      queue: "cuda"
